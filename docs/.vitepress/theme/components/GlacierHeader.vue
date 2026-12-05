@@ -31,16 +31,14 @@ onUnmounted(() => {
 <template>
   <header class="glacier-header" role="banner">
     <div class="glacier-header-inner">
-      <div class="glacier-header-spacer" aria-hidden="true" />
+      <a class="glacier-brand-link" :href="resolveHref('/')" :aria-label="SITE_CONFIG.brandName + ' 首页'">
+        <span class="glacier-brand-mark" aria-hidden="true">JC</span>
+        <span class="glacier-brand-titles">
+          <span class="glacier-brand-name">{{ SITE_CONFIG.brandName }}</span>
+        </span>
+      </a>
 
       <nav class="glacier-nav-center" aria-label="主导航">
-        <a
-          class="glacier-nav-item"
-          :class="{ 'is-active': currentRelPath === '/index.md' }"
-          :href="resolveHref('/')"
-        >
-          首页
-        </a>
         <a
           v-for="item in CENTER_NAV_ENTRIES"
           :key="item.link"
