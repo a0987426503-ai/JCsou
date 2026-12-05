@@ -32,7 +32,7 @@ onUnmounted(() => {
   <header class="glacier-header" role="banner">
     <div class="glacier-header-inner">
       <a class="glacier-brand-link" :href="resolveHref('/')" :aria-label="SITE_CONFIG.brandName + ' 首页'">
-        <span class="glacier-brand-mark" aria-hidden="true">GT</span>
+        <span class="glacier-brand-mark" aria-hidden="true">JC</span>
         <span class="glacier-brand-titles">
           <span class="glacier-brand-name">{{ SITE_CONFIG.brandName }}</span>
           <span class="glacier-brand-sub">{{ SITE_CONFIG.subBrandName }}</span>

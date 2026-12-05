@@ -50,7 +50,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: SITE_CONFIG.brandName,
   description:
-    '冰川脉搏实验室（Glacier Telemetry Briefing）：聚焦晚高峰 20:00—23:00 稳连与低延迟实战选型，提供 15 家机场与梯子品牌档案、透明套餐账本、客户端配置与线路观测报告。',
+    '机场搜（jichangsou.homes）：聚焦晚高峰 20:00—23:00 稳连与低延迟实战选型，提供 15 家机场与梯子品牌档案、透明套餐账本、客户端配置与线路观测报告。',
   cleanUrls: false,
   ignoreDeadLinks: [/^\/go\//],
   lastUpdated: true,

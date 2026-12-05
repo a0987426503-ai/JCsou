@@ -2,7 +2,7 @@
   "name": "glacier-telemetry-briefing",
   "version": "1.0.0",
   "private": true,
-  "description": "冰川路由简报 - 晚高峰稳连与低延迟实战参考百科",
+  "description": "机场搜 - 晚高峰稳连与低延迟实战参考百科",
   "type": "module",
   "scripts": {
     "dev": "vitepress dev docs",

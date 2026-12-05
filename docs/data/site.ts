@@ -15,8 +15,8 @@ export interface SiteMetaConfig {
 export const SITE_CONFIG: SiteMetaConfig = {
   domain: 'jichangsou.homes',
   baseUrl: 'https://jichangsou.homes',
-  brandName: '冰川脉搏实验室',
-  subBrandName: 'Glacier Telemetry Briefing',
+  brandName: '机场搜',
+  subBrandName: 'jichangsou.homes',
   primaryRecommendBrand: '环球梯',
   telegramHandle: '@swbl1100',
   telegramUrl: 'https://t.me/swbl1100',

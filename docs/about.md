@@ -3,7 +3,7 @@ template: article
 title: 编辑原则、晚高峰测试口径、免责声明与联系我们
 category: telemetry
 categoryLabel: 站点披露
-description: 说明冰川脉搏实验室在晚高峰 20:00—23:00 实战视角下的独立测评口径、商业推广披露边界与 Telegram 联系方式 @swbl1100。
+description: 说明机场搜在晚高峰 20:00—23:00 实战视角下的独立测评口径、商业推广披露边界与 Telegram 联系方式 @swbl1100。
 answerFirst: 本站为独立第三方数据与技术百科站点，非任何机场或代理软件官方。我们坚持先短周期实测原则，区分编辑评估与商业推广入口，不作退款保证或永久在线承诺。
 updatedAt: 2026-12-05
 related:

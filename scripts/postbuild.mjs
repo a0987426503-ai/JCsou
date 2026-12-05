@@ -10,7 +10,7 @@ const ROOT_PREVIEW_ENTRY = path.join(ROOT_DIR, '本地预览.html');
 
 const SITE_DOMAIN = 'jichangsou.homes';
 const BASE_URL = `https://${SITE_DOMAIN}`;
-const SITE_BRAND = '冰川脉搏实验室';
+const SITE_BRAND = '机场搜';
 const INDEXNOW_KEY = '8f4c2a91e7b34d60a5c8f129e40b7d3a';
 
 function walkFiles(dir, result = []) {

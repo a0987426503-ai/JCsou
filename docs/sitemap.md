@@ -3,7 +3,7 @@ template: article
 title: 全站视觉索引地图（HTML Sitemap）
 category: telemetry
 categoryLabel: 站内索引
-description: 冰川脉搏实验室全站页面目录直达，覆盖 4 大专题中心、15 家品牌档案、套餐账本、客户端指南与技术百科。
+description: 机场搜全站页面目录直达，覆盖 4 大专题中心、15 家品牌档案、套餐账本、客户端指南与技术百科。
 answerFirst: 本页汇集本站全部规范 HTML 页面入口，方便读者与检索工具按栏目结构快速直达任意品牌档案、资费对比表或排障文章。
 updatedAt: 2026-12-05
 ---
