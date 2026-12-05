@@ -1,0 +1,22 @@
+# Cloudflare Pages 301 & 302 Redirect Rules
+# 1) 301 Permanent Redirects: Consolidate index.html & www domain weights to canonical root
+/index.html / 301
+https://www.jichangsou.homes/* https://jichangsou.homes/:splat 301
+http://www.jichangsou.homes/* https://jichangsou.homes/:splat 301
+
+# 2) 302 Temporary Redirects: Brand Outbound Affiliate Cloak Paths
+/go/huanqiuti https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0 302
+/go/dalaoyun https://ppsvip01.dalaoyunaff.com/#/?code=Iz1GlCVa 302
+/go/shandianshu https://ppsvip01.shandianshuaff.com/#/?code=QbLF8tjB 302
+/go/yunjiexian https://pp01.yunjiexianaff.com/#/?code=6Y9vSMcc 302
+/go/liulianyun https://123pp01.liulianyunaff.com/#/?code=MsZP3u7G 302
+/go/shenxing https://pps123.shenxingaff.com/#/?code=6tQ7zHUc 302
+/go/edgenova https://wep.edgenovaaff.com/#/?code=mLLL6h6F 302
+/go/jilianyun https://haozevpn.jlyvipaff.com/#/?code=jwCMOvQO 302
+/go/sujie https://pygllc.speedworldaff.cc/#/?code=kcoensXG 302
+/go/yuntu https://super.ytjcok.org/#/register?code=poKwFVtv 302
+/go/kexinyun https://everett7623.kosingaff.com/#/?code=sFKkfEYs 302
+/go/guangnianti https://gnt001.gntvipaff.cc/#/?code=PQhPFDhO 302
+/go/shunyun https://ddd.jichang.best/#/register?code=nldUZaYc 302
+/go/kuaili https://fanxiaobin.kuailiaff.com/#/?code=e0cAmK7F 302
+/go/kunpeng https://kunpengjiasu.com/#/register?code=WPugVZUe 302
