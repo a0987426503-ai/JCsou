@@ -1,4 +1,4 @@
-﻿<script setup lang="ts">
+<script setup lang="ts">
 import { computed, onMounted, onUnmounted, ref } from 'vue';
 import { useData } from 'vitepress';
 import { CENTER_NAV_ENTRIES, SITE_CONFIG } from '../../../data/site';
@@ -35,7 +35,6 @@ onUnmounted(() => {
         <span class="glacier-brand-mark" aria-hidden="true">JC</span>
         <span class="glacier-brand-titles">
           <span class="glacier-brand-name">{{ SITE_CONFIG.brandName }}</span>
-          <span class="glacier-brand-sub">{{ SITE_CONFIG.subBrandName }}</span>
         </span>
       </a>
 
