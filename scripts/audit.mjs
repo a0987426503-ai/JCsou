@@ -140,9 +140,16 @@ if (!fs.existsSync(redirectsPath)) {
   errors++;
 } else {
   const rTxt = fs.readFileSync(redirectsPath, 'utf8');
-  if (!rTxt.includes('/index.html / 301') || !rTxt.includes('https://www.jichangsou.homes/* https://jichangsou.homes/:splat 301')) {
-    console.error('MISSING 301 rules in _redirects');
+  const rLines = rTxt.split(/\r?\n/);
+  if (!rLines.includes('/index.html / 301')) {
+    console.error('MISSING /index.html / 301 rule in _redirects');
     errors++;
+  }
+  for (const line of rLines) {
+    if (!line.startsWith('/')) {
+      console.error('INVALID _redirects line (must start with /):', JSON.stringify(line));
+      errors++;
+    }
   }
   for (const gp of expectedGoPaths) {
     if (!rTxt.includes(`${gp} `)) {

@@ -1,10 +1,4 @@
-# Cloudflare Pages 301 & 302 Redirect Rules
-# 1) 301 Permanent Redirects: Consolidate index.html & www domain weights to canonical root
 /index.html / 301
-https://www.jichangsou.homes/* https://jichangsou.homes/:splat 301
-http://www.jichangsou.homes/* https://jichangsou.homes/:splat 301
-
-# 2) 302 Temporary Redirects: Brand Outbound Affiliate Cloak Paths
 /go/huanqiuti https://123pps01.huanqiutiaff.com/#/?code=j5VBUvw0 302
 /go/dalaoyun https://ppsvip01.dalaoyunaff.com/#/?code=Iz1GlCVa 302
 /go/shandianshu https://ppsvip01.shandianshuaff.com/#/?code=QbLF8tjB 302
